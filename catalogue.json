@@ -2,7 +2,11 @@
   {
     "name": "Autres",
     "color": "#626b70",
-    "products": []
+    "products": [
+      "Bouffe molle Pica",
+      "Foin",
+      "Bouffe poissons"
+    ]
   },
   {
     "name": "Hygiène et beauté",
@@ -10,6 +14,9 @@
     "products": [
       "Papier toilette",
       "Savon",
+      "Cotons tiges",
+      "Shampoing",
+      "Gel douche",
       "Shampooing",
       "Dentifrice",
       "Mouchoirs"
@@ -23,6 +30,9 @@
       "Multifruit",
       "Cola",
       "Rhum",
+      "Sirop de cassis",
+      "Sirop de pamplemousse",
+      "Sirop de citron",
       "Vin rouge",
       "Vin blanc",
       "Bières"
@@ -33,6 +43,9 @@
     "color": "#515fa5",
     "products": [
       "Lessive",
+      "Papier cuisson",
+      "Papier alu",
+      "Film alimentaire",
       "Liquide vaisselle",
       "Essuie-tout",
       "Sacs poubelle",
@@ -59,6 +72,8 @@
       "Sucre",
       "Chocolat",
       "Biscuits",
+      "Biscottes",
+      "Cracottes",
       "Céréales",
       "Confiture",
       "Café",
@@ -164,9 +179,9 @@
     "name": "Boulangerie",
     "color": "#99652e",
     "products": [
-      "Pain",
+      "Pain bio",
       "Baguette",
-      "Biscottes",
+      "Pitch",
       "Pain de mie"
     ]
   },
