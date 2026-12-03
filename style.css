@@ -1,0 +1,11 @@
+*{box-sizing:border-box}body{margin:0;font:16px system-ui;background:#f4f6f3;color:#19352e}header{background:#174c42;color:white;padding:16px;position:sticky;top:0;z-index:1}h1{margin:0 0 12px}small{font-size:12px}main{max-width:900px;margin:auto;padding:16px}button,input,select{font:inherit;border:1px solid #aebdb6;border-radius:9px;padding:12px}button{cursor:pointer;background:white;color:#174c42}form{display:flex;gap:6px}#name{min-width:0;flex:1}#qty{width:75px}section{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:8px}section button{min-height:75px;overflow-wrap:anywhere}#todo button{background:#a83232;color:white;border:0}#done button{opacity:.65}#search{width:100%;margin-bottom:10px}h2{font-size:19px} @media(prefers-color-scheme:dark){body{background:#172522;color:#e5eee8}button,input,select{background:#263b35;color:white}}
+
+#delete{color:#b42318}button:disabled{opacity:.45;cursor:default}header button,header select{margin:2px}
+@media(prefers-color-scheme:dark){#delete{color:#ffb4ab}}
+
+#frequent button{border:2px solid #429b79}#frequent-empty{font-size:14px;opacity:.75}
+
+section button, #todo button, #frequent button {background:var(--family,#626b70);color:white;border:1px solid rgba(255,255,255,.35)}
+#todo button {border:2px solid currentColor;font-weight:650} #frequent button {border:2px solid rgba(255,255,255,.65)}
+
+header{padding-top:calc(16px + env(safe-area-inset-top));padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}main{padding-bottom:calc(16px + env(safe-area-inset-bottom));padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
