@@ -1,0 +1,23 @@
+{
+  "name": "Gnirb¡",
+  "short_name": "Gnirb¡",
+  "start_url": "./",
+  "display": "fullscreen",
+  "background_color": "#172522",
+  "theme_color": "#172522",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "orientation": "any",
+  "id": "./",
+  "scope": "./"
+}
