@@ -1,0 +1,181 @@
+[
+  {
+    "name": "Autres",
+    "color": "#626b70",
+    "products": []
+  },
+  {
+    "name": "Hygiène et beauté",
+    "color": "#aa477c",
+    "products": [
+      "Papier toilette",
+      "Savon",
+      "Shampooing",
+      "Dentifrice",
+      "Mouchoirs"
+    ]
+  },
+  {
+    "name": "Boissons",
+    "color": "#287e85",
+    "products": [
+      "Café",
+      "Thé",
+      "Eau",
+      "Jus de fruits",
+      "Soda",
+      "Rhum",
+      "Vin rouge",
+      "Vin blanc",
+      "Bières"
+    ]
+  },
+  {
+    "name": "Entretien ménager",
+    "color": "#515fa5",
+    "products": [
+      "Lessive",
+      "Liquide vaisselle",
+      "Essuie-tout",
+      "Sacs poubelle",
+      "Éponges"
+    ]
+  },
+  {
+    "name": "Épicerie salée",
+    "color": "#a55a23",
+    "products": [
+      "Pâtes",
+      "Riz",
+      "Farine",
+      "Semoule",
+      "Lentilles",
+      "Pois chiches",
+      "Haricots rouges"
+    ]
+  },
+  {
+    "name": "Épicerie sucrée",
+    "color": "#86539c",
+    "products": [
+      "Sucre",
+      "Chocolat",
+      "Biscuits",
+      "Céréales",
+      "Confiture",
+      "Miel"
+    ]
+  },
+  {
+    "name": "Conserves et condiments",
+    "color": "#82701e",
+    "products": [
+      "Sel",
+      "Poivre",
+      "Huile",
+      "Vinaigre",
+      "Moutarde",
+      "Mayonnaise",
+      "Ketchup",
+      "Maïs",
+      "Sauce tomate",
+      "Bouillon"
+    ]
+  },
+  {
+    "name": "Produits frais",
+    "color": "#367db5",
+    "products": [
+      "Lait",
+      "Œufs",
+      "Beurre",
+      "Fromage",
+      "Yaourt",
+      "Crème",
+      "Mozzarella",
+      "Emmental",
+      "Comté",
+      "Camembert",
+      "Chèvre",
+      "Parmesan",
+      "Feta"
+    ]
+  },
+  {
+    "name": "Viandes et poissons",
+    "color": "#a83f46",
+    "products": [
+      "Poulet",
+      "Jambon",
+      "Steak",
+      "Bœuf",
+      "Porc",
+      "Dinde",
+      "Saucisses",
+      "Lardons",
+      "Saumon",
+      "Thon",
+      "Cabillaud",
+      "Crevettes",
+      "Sardines"
+    ]
+  },
+  {
+    "name": "Fruits et légumes",
+    "color": "#388044",
+    "products": [
+      "Tomates",
+      "Pommes",
+      "Carottes",
+      "Pommes de terre",
+      "Oignons",
+      "Ail",
+      "Salade",
+      "Concombre",
+      "Courgettes",
+      "Aubergines",
+      "Poivrons",
+      "Champignons",
+      "Brocoli",
+      "Chou-fleur",
+      "Haricots verts",
+      "Petits pois",
+      "Épinards",
+      "Poireaux",
+      "Bananes",
+      "Oranges",
+      "Citrons",
+      "Poires",
+      "Raisins",
+      "Fraises",
+      "Framboises",
+      "Pêches",
+      "Abricots",
+      "Melon",
+      "Pastèque",
+      "Kiwi",
+      "Ananas",
+      "Avocat"
+    ]
+  },
+  {
+    "name": "Boulangerie",
+    "color": "#99652e",
+    "products": [
+      "Pain",
+      "Baguette",
+      "Biscottes",
+      "Pain de mie"
+    ]
+  },
+  {
+    "name": "Surgelés",
+    "color": "#326b91",
+    "products": [
+      "Glace",
+      "Pizza surgelée",
+      "Légumes surgelés",
+      "Frites surgelées"
+    ]
+  }
+]
