@@ -19,11 +19,9 @@
     "name": "Boissons",
     "color": "#287e85",
     "products": [
-      "Café",
-      "Thé",
       "Eau",
-      "Jus de fruits",
-      "Soda",
+      "Multifruit",
+      "Cola",
       "Rhum",
       "Vin rouge",
       "Vin blanc",
@@ -63,6 +61,8 @@
       "Biscuits",
       "Céréales",
       "Confiture",
+      "Café",
+      "Thé",
       "Miel"
     ]
   },
@@ -74,6 +74,7 @@
       "Poivre",
       "Huile",
       "Vinaigre",
+      "Vinaigre balsamique",
       "Moutarde",
       "Mayonnaise",
       "Ketchup",
@@ -113,6 +114,7 @@
       "Dinde",
       "Saucisses",
       "Lardons",
+      "Allumettes",
       "Saumon",
       "Thon",
       "Cabillaud",
