@@ -1,5 +1,5 @@
-const C = 'courses-v22';
-self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(['./', 'index.html', 'style.css', 'app.js?v=22', 'theme.js', 'catalogue.json', 'manifest.json', 'icon-192.png', 'icon-512.png']))));
+const C = 'courses-v23';
+self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(['./', 'index.html', 'style.css', 'app.js?v=23', 'theme.js', 'catalogue.json', 'manifest.json', 'icon-192.png', 'icon-512.png']))));
 self.addEventListener('fetch', e => { if (new URL(e.request.url).origin === location.origin && e.request.method === 'GET')
   e.respondWith(fetch(e.request).catch(() => caches.match(e.request))); });
 self.addEventListener('install', () => self.skipWaiting());

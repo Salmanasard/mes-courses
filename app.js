@@ -46,7 +46,8 @@ async function addFromSearch(name) {
 function render() {
   for (const id of ['todo', 'frequent', 'catalog'])
     $(id).replaceChildren();
-  for (const x of items.filter(x => !x.bought).sort(compareItems)) {
+  const query = norm($('search').value);
+  for (const x of items.filter(x => !x.bought && norm(x.name).includes(query)).sort(compareItems)) {
     tile($('todo'), x.name + (x.qty ? ' · ' + x.qty : ''), async () => {
       check(await db.from('items').update({ bought: true }).eq('id', x.id));
       await refresh();
@@ -132,7 +133,15 @@ $('add').onsubmit = run(async (e) => {
   if (!value)
     return;
   const matches = availableNames();
-  await addFromSearch(matches.length === 1 ? matches[0] : value);
+  const existing = items.filter(x => !x.bought && norm(x.name).includes(norm(value)));
+  const exact = existing.find(x => norm(x.name) === norm(value));
+  if (exact || (existing.length === 1 && matches.length === 0)) {
+    $('search').value = '';
+    render();
+    $('search').focus();
+    return;
+  }
+  await addFromSearch(matches.length === 1 && existing.length === 0 ? matches[0] : value);
 });
 $('search').oninput = render;
 run(async () => { const response = await fetch('catalogue.json', { cache: 'no-cache' }); if (!response.ok)
