@@ -2,7 +2,7 @@
   "name": "Gnirb¡",
   "short_name": "Gnirb¡",
   "start_url": "./",
-  "display": "fullscreen",
+  "display": "standalone",
   "background_color": "#172522",
   "theme_color": "#172522",
   "icons": [
