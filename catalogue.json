@@ -13,6 +13,7 @@
     "color": "#aa477c",
     "products": [
       "Papier toilette",
+      "PQ",
       "Savon",
       "Cotons tiges",
       "Gel douche",
@@ -68,7 +69,8 @@
     "name": "Épicerie sucrée",
     "color": "#86539c",
     "products": [
-      "Sucre",
+      "Sucre en poudre",
+      "Sucre mx",
       "Chocolat",
       "Biscuits",
       "Biscottes",
@@ -85,6 +87,11 @@
     "color": "#82701e",
     "products": [
       "Sel",
+      "Cacahuètes grillées à sec",
+      "Cacahuètes de comptoir",
+      "Pistaches",
+      "Chips",
+      "Pop corn",
       "Poivre",
       "Huile",
       "Vinaigre",
@@ -94,6 +101,7 @@
       "Ketchup",
       "Maïs",
       "Sauce tomate",
+      "Sauce tomate pizza",
       "Bouillon"
     ]
   },
